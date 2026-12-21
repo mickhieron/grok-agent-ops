@@ -75,6 +75,8 @@ flowchart TD
 
 ## Skills included
 
+Reusable marketing tips, copy rules, video cuts, growth loops, and agent-ops procedures. Load the matching `SKILL.md` when the job fits.
+
 | Skill | What it does |
 |---|---|
 | [`no-em-dashes`](skills/no-em-dashes/SKILL.md) | A house punctuation rule applied to every draft |
@@ -85,6 +87,23 @@ flowchart TD
 | [`cold-outreach-debug-order`](skills/cold-outreach-debug-order/SKILL.md) | Diagnose outreach in the right order and keep messages short |
 | [`grant-application-filler`](skills/grant-application-filler/SKILL.md) | Fill an application from a fact file and stop before Submit |
 | [`action-item-format`](skills/action-item-format/SKILL.md) | Hand a person a task in one pass, built for a phone screen |
+| [`result-first-demo-posts`](skills/result-first-demo-posts/SKILL.md) | Show a real result first, then the setup, so the right people save the post |
+| [`trend-to-pack`](skills/trend-to-pack/SKILL.md) | Turn one daily trend into a finished, linted, multi-format posting pack |
+| [`instagram-reels-cut`](skills/instagram-reels-cut/SKILL.md) | Cut Instagram Reels for stranger-first discovery, retention, shares, and saves |
+| [`facebook-reels-cut`](skills/facebook-reels-cut/SKILL.md) | Cut Facebook Reels for sound-off viewing, non-follower discovery, and covers |
+| [`linkedin-native-short-video`](skills/linkedin-native-short-video/SKILL.md) | Cut and package native LinkedIn short video and Reels |
+| [`x-native-short-video`](skills/x-native-short-video/SKILL.md) | Cut and package native short video for X, with completion and profile conversion in mind |
+| [`moment-of-need-reply-rules`](skills/moment-of-need-reply-rules/SKILL.md) | Draft a public X reply that helps first when someone posts about a pain you solve |
+| [`pain-point-retargeting-lists`](skills/pain-point-retargeting-lists/SKILL.md) | Save public handles by pain-point category for retargeting, lookalikes, or approved outreach |
+| [`linkedin-connect-and-thank-you`](skills/linkedin-connect-and-thank-you/SKILL.md) | Pick daily LinkedIn connection targets and send a short product-only thank-you after accept |
+| [`x-ranking-clean-follows`](skills/x-ranking-clean-follows/SKILL.md) | Build X follow and unfollow lists that protect ranking and avoid follow-churn |
+| [`meta-ads-learning-test`](skills/meta-ads-learning-test/SKILL.md) | Plan, set up, monitor, and report a Meta ads learning test, including tracking checks |
+
+## Guides
+
+| Guide | What it covers |
+|---|---|
+| [`how-to-build-a-chief-of-staff`](guides/how-to-build-a-chief-of-staff.md) | How to run founder or marketer work through one Chief of Staff router and a small fleet of specialist bots |
 
 ## Design rules that paid off
 
